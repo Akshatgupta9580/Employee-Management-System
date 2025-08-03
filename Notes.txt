@@ -1,5 +1,0 @@
-i should move directly to the admin dashboard and i should see my information here like my name beacuse i am already logged in the system futhrer it means verify the user for the verification of the user  
-
-create a middleware  to check the verification of user then will call a function 
-
-#4 Department section
